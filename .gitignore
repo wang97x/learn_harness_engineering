@@ -1,0 +1,62 @@
+﻿# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Build and packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Test and coverage artifacts
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.hypothesis/
+
+# Jupyter and notebooks
+.ipynb_checkpoints/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local environment and secrets
+.env
+.env.*
+*.local
+
+# Project-local temp outputs
+scratch/*
+!scratch/.gitkeep
+
+# Logs and runtime dumps
+*.log
+*.pid
+*.out
+*.err
+
+# Local test outputs
+projects/hello_harness/.pytest_cache/
+projects/hello_harness/htmlcov/
+projects/hello_harness/.coverage
+projects/hello_harness/.coverage.*
